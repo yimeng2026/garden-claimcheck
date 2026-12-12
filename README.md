@@ -12,3 +12,5 @@
 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 引文完整性对齐 |
 
 **完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+| [garden-cea](https://github.com/yimeng2026/garden-cea) / [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 语料：七论与 P1–P6 的引文-主张核对对象 |
