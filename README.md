@@ -18,7 +18,7 @@
 | 主语言 | Python |
 | 提交 / 最近推送 | 21 次提交 / 2026-12-12 |
 | 当前状态 | 🟢 活跃 |
-| 根目录内容 | `LICENSE/` `NOTICE.md` `docs/` `examples/` `fixtures/` `ledger/` `patents/` `templates/` `tools/` |
+| 根目录内容 | `LICENSE` `NOTICE.md` `docs/` `examples/` `fixtures/` `ledger/` `patents/` `templates/` `tools/` |
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
@@ -28,7 +28,6 @@
 |---|---|
 | [garden-fcf](https://github.com/yimeng2026/garden-fcf) | claimcheck 字段内嵌 |
 | [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 引文完整性对齐 |
+| [garden-cea](https://github.com/yimeng2026/garden-cea) / [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 语料：七论与 P1–P6 的引文-主张核对对象 |
 
 **完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
-
-| [garden-cea](https://github.com/yimeng2026/garden-cea) / [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 语料：七论与 P1–P6 的引文-主张核对对象 |
