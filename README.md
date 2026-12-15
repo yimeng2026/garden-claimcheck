@@ -22,6 +22,32 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `tools/` | `verify_claims.py` 引文-主张核对器 + 离线自测 |
+| `examples/` | 主张清单示例 |
+| `fixtures/` | Crossref 返回样例（离线自测用） |
+| `docs/` | 立项说明书、数据纪律、复用矩阵等治理文档 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+| `patents/` | 专利判定说明（不立/模板/草案） |
+
+## 复现命令
+
+```bash
+# 离线自测（与 CI 一致）
+python3 tools/selftest.py
+
+# 语法自检
+python3 -m compileall -q .
+```
+
+**未在本机验证**：
+- `python3 tools/verify_claims.py --claims examples/claims.example.json`：仓内示例是 `{"claims": [...]}` 对象，而工具按顶层数组解析，会抛 `AttributeError`，该命令**未跑通**；结构自检请用 `tools/selftest.py`。
+- `--online` 模式访问 api.crossref.org，未在本机验证。
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |
